@@ -60,7 +60,7 @@ A comprehensive web-based gate pass and hostel in/out management system built wi
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/yourusername/Digital-Gatepass-System.git
+git clone https://github.com/hanak13/Digital-Gatepass-System.git
 cd Digital-Gatepass-System
 ```
 
