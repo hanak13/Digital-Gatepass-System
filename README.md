@@ -20,6 +20,33 @@ A comprehensive web-based gate pass and hostel in/out management system built wi
 - ⚙️ **Admin Settings** — Customizable system settings, background, master data
 - 📁 **Dynamic Tables** — Admin can create and manage custom data tables
 
+## 📸 Screenshots
+
+<details>
+<summary><b>Click to expand screenshots</b></summary>
+
+| Admin Dashboard | Login Page |
+|:---:|:---:|
+| <img src="screenshots/admin-dashboard.png" width="400"> | <img src="screenshots/login.png" width="400"> |
+
+| Student Request Gatepass | Staff Pending Requests |
+|:---:|:---:|
+| <img src="screenshots/student-request.png" width="400"> | <img src="screenshots/staff-pending.png" width="400"> |
+
+| QR Scanner Camera | QR Barcode View |
+|:---:|:---:|
+| <img src="screenshots/qr-scanner.png" width="400"> | <img src="screenshots/qr-barcode-view.png" width="400"> |
+
+| Analytics Dashboard | View Logs |
+|:---:|:---:|
+| <img src="screenshots/analytics.png" width="400"> | <img src="screenshots/view-logs.png" width="400"> |
+
+| Gatepass PDF | Dark Mode |
+|:---:|:---:|
+| <img src="screenshots/gatepass-pdf.png" width="400"> | <img src="screenshots/dark-mode.png" width="400"> |
+
+</details>
+
 ---
 
 ## 🛠 Tech Stack
