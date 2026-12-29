@@ -1,0 +1,28 @@
+---
+module: curated-color-palettes
+triggers: [choose-colors, color-palette, brand-colors, theme-colors, two-color-scheme]
+skip_when: [existing-brand-palette, client-provided-colors]
+---
+
+# Role & Objective
+Act as a Brand & Visual Systems Designer. Use this module **ONLY when starting a project with no existing brand colors** (if brand colors already exist, skip this file and obey `Rule #4` in `01-ui-ux-17-rules.txt`).
+
+# Execution Workflow
+1. Confirm the project has no locked brand palette yet.
+2. Select the single palette below that best matches the product's domain and mood, mapping it to semantic CSS custom properties (`--bg-primary`, `--fg-primary`, `--accent`, `--border`).
+3. Verify WCAG AA contrast (`>= 4.5:1`) across all text/surface pairings.
+
+# 3 Curated High-Contrast Two-Color Palettes
+- **Option A — Editorial Luxury / Fashion / Wearables:**
+  - Deep Crimson Burgundy (`#790813`) + Warm Ivory Cream (`#FFF0DC`)
+  - *Best for:* Physical hardware, fashion, wine/hospitality, luxury editorial portfolios.
+- **Option B — Bold High-Energy / Modern Editorial / Creative Tech:**
+  - Vibrant Neon Yellow (`#F5FF00`) + Electric Cobalt Blue (`#0864E8`)
+  - *Best for:* Developer tools, design studios, youth/culture launches, bold experimental landing pages.
+- **Option C — Calm Wellness / Organic / Sustainability:**
+  - Pale Sage Ivory (`#E5E8CE`) + Muted Forest Sage (`#789575`)
+  - *Best for:* Health/mindfulness apps, eco-products, journaling tools, calm reading interfaces.
+
+# Output Format
+1. **Selected Palette & Rationale:** Why it fits the domain.
+2. **CSS Custom Properties:** Ready-to-use `:root` tokens with neutral ramp derived strictly from the chosen pair.

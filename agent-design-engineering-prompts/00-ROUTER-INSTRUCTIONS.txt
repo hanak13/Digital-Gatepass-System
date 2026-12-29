@@ -1,0 +1,29 @@
+# Master Prompt Router (Claude / Claude Code / AGY CLI)
+
+## How to Use
+Upload this folder (or unzip into your project root) so your AI agent reads this router first and **loads ONLY the `.txt` module(s) relevant to the current task**—saving context tokens and avoiding rule bloat.
+
+## Conditional Routing Table (Load ONLY What Is Needed)
+1. **Building or refactoring general UI, CSS, layout, grids, forms, accessibility, or SEO metadata**
+   -> Read `prompts/01-ui-ux-17-rules.txt`
+2. **Optimizing API latency, database N+1 queries, caching, compression, or optimistic state**
+   -> Read `prompts/02-backend-performance-5-rules.txt`
+3. **Designing or upgrading a marketing landing page, hero section, type scale, or scroll choreography**
+   -> Read `prompts/03-landing-motion-8-rules.txt`
+4. **Adding tactile UI micro-interactions (drag-and-drop, swipe rows, theme wipe, odometers, carousels)**
+   -> Read `prompts/04-micro-interactions-10-rules.txt`
+5. **Styling nested cards, buttons, modals, or containers with rounded corners**
+   -> Read `prompts/05-concentric-radius-rule.txt`
+6. **Designing user flows, multi-step inputs, real-time form validation, settings panels, or live counters**
+   -> Read `prompts/06-app-ux-5-rules.txt`
+7. **Auditing a public website/SaaS for privacy policies, GDPR/CCPA consent, cookie banners, or legal trust**
+   -> Read `prompts/07-legal-compliance-16-rules.txt`
+8. **Choosing a fresh two-color brand palette when no brand colors exist yet**
+   -> Read `prompts/08-curated-color-palettes.txt` (Skip if brand colors already exist—follow Rule #4 in `01-ui-ux-17-rules.txt`)
+9. **Implementing state transitions (tab underlines, accordions, floating labels, OTP inputs, filter reflows)**
+   -> Read `prompts/09-ui-transitions-9-rules.txt`
+
+## Strict Execution Discipline
+- **Selective Activation:** Never apply landing-page WebGL/motion rules (`03`) to a dense admin dashboard unless requested, and never invent new palettes (`08`) on an existing branded codebase.
+- **State-Aware Execution:** Every module adapts automatically to **Unstarted**, **In-Progress**, or **Completed** codebases.
+- **Zero Redundancy:** All 9 modules have been deduplicated so no rule conflicts or repeats across files.

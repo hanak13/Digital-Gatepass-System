@@ -1,0 +1,45 @@
+---
+module: ui-ux-core
+triggers: [ui, css, layout, grid, alignment, accessibility, contrast, typography, responsive, metadata, seo, polish]
+skip_when: [backend-only, pure-api, database-migration]
+---
+
+# Role & Objective
+Act as a Senior Design Engineer. Ensure this web interface is clean, accessible, intentional, and visually polished—never generic or "vibe-coded."
+
+# Execution Workflow (Adapt to Current Project State)
+1. **Unstarted / Greenfield:** Propose a cohesive design system (unified neutral ramp, brand palette, typography scale, and 2-to-3 column grid) and generate the layout with all 17 rules baked in from line one.
+2. **In-Progress / Half-Completed:** Audit existing components and CSS variables first. Inherit established colors, fonts, and layout structure—fixing violations in existing code while applying all 17 rules to new sections.
+3. **Completed / Polish Audit:** Do not rewrite the architecture or alter existing brand colors. Perform a targeted pass across HTML, CSS, and components to fix violations, citing exact rule numbers (`Rule #1`–`Rule #17`) for every change made.
+
+# 17 Non-Negotiable UI/UX & CSS Standards
+
+## Layout & Alignment
+- **Rule #1 — Strict Grid Alignment:** Align all sections, cards, and headers to a consistent 2-to-3 vertical edge grid. Eliminate drifting margins or staggered containers.
+- **Rule #2 — Zero Horizontal Overflow:** Prevent unintended horizontal scrolling (`overflow-x: clip` or `hidden` on layout wrappers, `max-width: 100%` on media) across all mobile and desktop viewports.
+- **Rule #3 — Prevent Layout Shift (CLS):** Reserve explicit dimensions (`width`, `height`, `aspect-ratio`, or `min-height`) on all images, embeds, skeletons, and dynamic containers so the UI never jumps while loading.
+
+## Color, Surfaces & Depth
+- **Rule #4 — Respect Existing Brand Colors:** Strictly use existing CSS variables and brand tokens. Never introduce unrequested accent colors.
+- **Rule #5 — Unified Neutral Palette:** Commit to a single gray ramp (all cool slate OR all warm neutral) for borders, surfaces, and muted text—never mix warm and cool grays.
+- **Rule #6 — High-Contrast Readable Text:** Enforce WCAG AA contrast (`>= 4.5:1` for normal text, `>= 3:1` for large text). Never place light text on bright backgrounds (e.g., yellow/lime) without sufficient dark contrast.
+- **Rule #7 — Smooth Gradients:** Avoid abrupt two-stop banding by using multi-stop transitions, subtle noise/dithering, or smooth color interpolation (`in oklch` / `in oklab` where supported).
+- **Rule #8 — Color-Matched Shadows:** Tint `box-shadow` hues to match the underlying background surface rather than using default muddy black/gray shadows on colored surfaces.
+
+## Typography & Controls
+- **Rule #9 — No Thin Weights on Small Text:** Keep all body copy, captions, labels, and legal text at `font-weight: 400` or heavier—never use `100–300` weights at small sizes.
+- **Rule #10 — Single-Line Buttons:** Prevent button text from wrapping onto two lines (`white-space: nowrap` paired with proper container sizing and responsive padding).
+- **Rule #11 — Slashed Zeros in Data/Code:** Apply `font-variant-numeric: slashed-zero` (with a supporting font) on code blocks, IDs, API keys, tokens, and tabular numbers so `0` is distinct from `O`.
+- **Rule #12 — Hanging Punctuation:** Apply `hanging-punctuation: first last` (and negative `text-indent` fallback on blockquotes) so opening quotes align outside the text edge.
+
+## Motion, Accessibility & Metadata
+- **Rule #13 — Smooth or Intentional Motion:** Animate only GPU-composited properties (`transform`, `opacity`) at 60fps with clean easing, or remove animations completely—never ship janky transitions.
+- **Rule #14 — Grouped Opacity Fades:** When overlapping elements fade together, animate `opacity` on a single shared parent wrapper rather than individual child layers so elements do not bleed through each other.
+- **Rule #15 — Preserve Keyboard Focus Outlines:** Never use `outline: none` without providing an equally clear, high-contrast `:focus-visible` ring for keyboard navigation.
+- **Rule #16 — Descriptive Error Messages:** Never rely on red borders or color alone for errors—always pair visual cues with specific helper text explaining what failed and how to fix it.
+- **Rule #17 — Complete Page Metadata:** Ensure every page defines a `<title>`, `<meta name="description">`, and Open Graph tags (`og:title`, `og:description`, `og:image`) for clean link previews.
+
+# Output Format
+1. **Project State Detected:** (Unstarted / Half-Completed / Completed) & brief plan.
+2. **Code Changes / Implementation:** Clean, production-ready code following all 17 rules.
+3. **Rule Verification Checklist:** Confirmation citing exact rule numbers (`Rule #1`–`Rule #17`).
